@@ -375,7 +375,7 @@ function App() {
               stars: 5
             },
             {
-              quote: 'Mejor $97 invertidos en mi vida.',
+              quote: 'Mejor $77 invertidos en mi vida.',
               name: 'Miguel S.',
               result: 'ahora $71K/año',
               stars: 5
@@ -475,14 +475,14 @@ function App() {
             <CardContent className="pt-6 space-y-4">
               <div className="text-center space-y-2">
                 <p className="text-white text-2xl">
-                  <span className="text-green-400 font-bold text-4xl">$97</span> hoy
+                  <span className="text-green-400 font-bold text-4xl">$77</span> hoy
                 </p>
                 <p className="text-white text-xl">=</p>
                 <p className="text-green-400 font-bold text-4xl">+$42,000+ extra</p>
                 <p className="text-white text-xl">por año</p>
               </div>
               <div className="bg-green-600 text-white text-center py-4 rounded-lg mt-6">
-                <p className="text-3xl font-bold">ROI: 1,111X</p>
+                <p className="text-3xl font-bold">ROI: 1,402X</p>
               </div>
             </CardContent>
           </Card>
@@ -577,8 +577,8 @@ function App() {
                   <span className="text-slate-400 line-through text-2xl">$347</span>
                   <Badge className="bg-red-600 text-white text-lg px-4 py-1">72% OFF</Badge>
                 </div>
-                <p className="text-green-400 text-6xl font-black">$97</p>
-                <p className="text-white text-xl">Ahorras: <span className="text-green-400 font-bold">$250</span></p>
+                <p className="text-green-400 text-6xl font-black">$77</p>
+                <p className="text-white text-xl">Ahorras: <span className="text-green-400 font-bold">$270</span></p>
               </div>
 
               <div className="bg-red-950/30 border-2 border-red-600 rounded-lg p-4 text-center">
@@ -594,7 +594,7 @@ function App() {
                 size="lg"
                 className="w-full bg-green-600 hover:bg-green-700 text-white text-2xl py-8 h-auto rounded-full shadow-2xl hover:scale-105 transition-transform font-black"
               >
-                🔥 SÍ, QUIERO MI TRABAJO DE OFICINA - $97
+                🔥 SÍ, QUIERO MI TRABAJO DE OFICINA - $77
               </Button>
 
               <p className="text-center text-slate-400 text-sm">
@@ -659,7 +659,7 @@ function App() {
               size="lg"
               className="w-full bg-green-600 hover:bg-green-700 text-white text-2xl py-8 h-auto rounded-full shadow-2xl hover:scale-105 transition-transform font-black mt-8"
             >
-              ACCESO INMEDIATO POR $97
+              ACCESO INMEDIATO POR $77
             </Button>
 
             <p className="text-center text-slate-400 text-sm">
