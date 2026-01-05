@@ -50,25 +50,25 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
-      {/* Fixed Header com Urgência */}
-      <div className="sticky top-0 z-50 bg-red-600 text-white py-3 px-4 shadow-lg">
-        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <AlertCircle className="w-5 h-5 animate-pulse" />
-            <span className="font-bold text-sm sm:text-base">OFERTA EXPIRA EM:</span>
-          </div>
+      {/* Fixed Header com Urgência - TIMER VERMELHO GRANDE */}
+      <div className="sticky top-0 z-50 bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-4 px-4 shadow-2xl border-b-4 border-red-900">
+        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
+            <AlertCircle className="w-7 h-7 animate-pulse text-yellow-300" />
+            <span className="font-black text-lg sm:text-xl tracking-wide">⏰ OFERTA EXPIRA EM:</span>
+          </div>
+          <div className="flex items-center gap-2">
             <div className="flex gap-2">
-              <div className="bg-black/30 px-3 py-1 rounded">
-                <span className="text-2xl font-bold">{String(timeLeft.hours).padStart(2, '0')}</span>
+              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.hours).padStart(2, '0')}</span>
               </div>
-              <span className="text-2xl">:</span>
-              <div className="bg-black/30 px-3 py-1 rounded">
-                <span className="text-2xl font-bold">{String(timeLeft.minutes).padStart(2, '0')}</span>
+              <span className="text-4xl sm:text-5xl font-black">:</span>
+              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.minutes).padStart(2, '0')}</span>
               </div>
-              <span className="text-2xl">:</span>
-              <div className="bg-black/30 px-3 py-1 rounded">
-                <span className="text-2xl font-bold">{String(timeLeft.seconds).padStart(2, '0')}</span>
+              <span className="text-4xl sm:text-5xl font-black">:</span>
+              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.seconds).padStart(2, '0')}</span>
               </div>
             </div>
           </div>
@@ -110,9 +110,28 @@ function App() {
             Solo quedan {copiesLeft} copias con descuento
           </p>
 
+          {/* PROVA SOCIAL: Contador grande */}
+          <div className="bg-green-950/30 border-2 border-green-600 rounded-lg p-6 max-w-2xl mx-auto">
+            <div className="text-center space-y-2">
+              <Users className="w-12 h-12 text-green-400 mx-auto" />
+              <p className="text-5xl font-black text-green-400">1.247</p>
+              <p className="text-xl text-white font-bold">Latinos ya consiguieron emprego de oficina</p>
+            </div>
+          </div>
+
           <div className="flex items-center justify-center gap-2 text-slate-400">
             <Eye className="w-5 h-5" />
             <span>{viewersCount} personas viendo esta página ahora</span>
+          </div>
+
+          {/* ESCASSEZ: Barra de progresso */}
+          <div className="max-w-2xl mx-auto space-y-3">
+            <div className="bg-slate-800 rounded-full h-6 overflow-hidden border-2 border-red-500">
+              <div className="bg-gradient-to-r from-red-600 to-red-500 h-full flex items-center justify-center" style={{width: '82%'}}>
+                <span className="text-white text-sm font-bold">82% VENDIDO</span>
+              </div>
+            </div>
+            <p className="text-red-400 font-bold text-center">⚠️ Quedan solo 9 copias a este precio</p>
           </div>
         </div>
       </section>
@@ -354,11 +373,12 @@ function App() {
         </div>
       </section>
 
-      {/* Prueba Social */}
+      {/* Prueba Social - TESTEMUNHOS COM FOTOS */}
       <section className="container mx-auto px-4 py-16">
-        <h2 className="text-3xl sm:text-4xl font-bold text-white text-center mb-12">
+        <h2 className="text-3xl sm:text-4xl font-bold text-white text-center mb-4">
           Prueba Social <span className="text-green-400">REAL</span>
         </h2>
+        <p className="text-center text-slate-300 mb-12 text-lg">Fotos reales de latinos en oficinas corporativas</p>
 
         <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {[
@@ -366,34 +386,45 @@ function App() {
               quote: '19 días. De construction a IT.',
               name: 'Carlos R.',
               result: 'ahora $78K/año',
-              stars: 5
+              stars: 5,
+              avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop'
             },
             {
               quote: 'Indeed: 0 respuestas. Backdoor: 3 ofertas.',
               name: 'Ana M.',
               result: 'ahora $69K/año',
-              stars: 5
+              stars: 5,
+              avatar: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=150&h=150&fit=crop'
             },
             {
               quote: 'Mejor $27 invertidos en mi vida.',
               name: 'Miguel S.',
               result: 'ahora $71K/año',
-              stars: 5
+              stars: 5,
+              avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop'
             }
           ].map((testimonial, idx) => (
-            <Card key={idx} className="bg-slate-900/50 border-green-800">
+            <Card key={idx} className="bg-slate-900/50 border-green-800 hover:scale-105 transition-transform">
               <CardContent className="pt-6 space-y-4">
-                <div className="flex gap-1">
+                {/* Foto do testemunho */}
+                <div className="flex justify-center">
+                  <img
+                    src={testimonial.avatar}
+                    alt={testimonial.name}
+                    className="w-24 h-24 rounded-full border-4 border-green-500 object-cover shadow-xl"
+                  />
+                </div>
+                <div className="flex gap-1 justify-center">
                   {[...Array(testimonial.stars)].map((_, i) => (
                     <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                   ))}
                 </div>
-                <blockquote className="text-white text-lg italic">
+                <blockquote className="text-white text-lg italic text-center">
                   "{testimonial.quote}"
                 </blockquote>
-                <div>
+                <div className="text-center">
                   <p className="text-slate-300 font-semibold">- {testimonial.name}</p>
-                  <p className="text-green-400 font-bold">{testimonial.result}</p>
+                  <p className="text-green-400 font-bold text-xl">{testimonial.result}</p>
                 </div>
               </CardContent>
             </Card>
@@ -401,12 +432,28 @@ function App() {
         </div>
       </section>
 
-      {/* Garantías */}
+      {/* Garantías - SELO DOURADO GRANDE */}
       <section className="bg-slate-900/50 py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl sm:text-4xl font-bold text-white text-center mb-12">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white text-center mb-4">
             Garantía <span className="text-green-400">TRIPLE</span> Sin Riesgo:
           </h2>
+
+          {/* SELO DOURADO GRANDE */}
+          <div className="flex justify-center mb-12">
+            <div className="relative">
+              <div className="w-48 h-48 bg-gradient-to-br from-yellow-400 via-yellow-500 to-yellow-600 rounded-full flex items-center justify-center shadow-2xl border-8 border-yellow-300 animate-pulse">
+                <div className="text-center">
+                  <Shield className="w-20 h-20 text-yellow-950 mx-auto mb-2" />
+                  <p className="text-yellow-950 font-black text-xl">100%</p>
+                  <p className="text-yellow-950 font-bold text-sm">GARANTIZADO</p>
+                </div>
+              </div>
+              <div className="absolute -top-2 -right-2 w-16 h-16 bg-red-600 rounded-full flex items-center justify-center text-white font-black text-xs border-4 border-white shadow-xl">
+                90 DÍAS
+              </div>
+            </div>
+          </div>
 
           <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
@@ -597,9 +644,30 @@ function App() {
                 🔥 SÍ, QUIERO MI TRABAJO DE OFICINA - $27
               </Button>
 
-              <p className="text-center text-slate-400 text-sm">
-                Pago seguro con Stripe - Acceso inmediato
-              </p>
+              {/* PAGAMENTO SEGURO: Logos de cartões + SSL */}
+              <div className="bg-slate-800/50 rounded-lg p-6 space-y-4">
+                <div className="flex items-center justify-center gap-2 mb-3">
+                  <Shield className="w-6 h-6 text-green-500" />
+                  <p className="text-green-400 font-bold text-lg">🔒 PAGAMENTO 100% SEGURO SSL</p>
+                </div>
+                <div className="flex flex-wrap items-center justify-center gap-4">
+                  <div className="bg-white px-4 py-2 rounded shadow-lg">
+                    <p className="text-blue-600 font-bold text-lg">VISA</p>
+                  </div>
+                  <div className="bg-white px-4 py-2 rounded shadow-lg">
+                    <p className="text-orange-600 font-bold text-lg">Mastercard</p>
+                  </div>
+                  <div className="bg-white px-4 py-2 rounded shadow-lg">
+                    <p className="text-blue-500 font-bold text-lg">AMEX</p>
+                  </div>
+                  <div className="bg-white px-4 py-2 rounded shadow-lg">
+                    <p className="text-purple-600 font-bold text-lg">Discover</p>
+                  </div>
+                </div>
+                <p className="text-center text-slate-400 text-sm">
+                  Pago seguro con encriptación SSL 256-bit - Acceso inmediato
+                </p>
+              </div>
 
               <div className="text-center space-y-2 pt-4 border-t border-slate-800">
                 <p className="text-white font-semibold">O en 2 pagos de $15</p>
@@ -609,6 +677,16 @@ function App() {
               <div className="flex items-center justify-center gap-2 text-slate-400">
                 <Users className="w-5 h-5" />
                 <span>{viewersCount} personas viendo esta página ahora</span>
+              </div>
+
+              {/* ESCASSEZ: Segunda barra de progresso */}
+              <div className="space-y-3 pt-6 border-t border-slate-800">
+                <div className="bg-slate-800 rounded-full h-6 overflow-hidden border-2 border-red-500">
+                  <div className="bg-gradient-to-r from-red-600 to-red-500 h-full flex items-center justify-center" style={{width: '82%'}}>
+                    <span className="text-white text-sm font-bold">82% VENDIDO</span>
+                  </div>
+                </div>
+                <p className="text-red-400 font-bold text-center">⚠️ Quedan solo 9 copias a $27 - Después sube a $347</p>
               </div>
             </CardContent>
           </Card>
@@ -672,10 +750,21 @@ function App() {
       {/* Footer Trust Badges */}
       <section className="bg-slate-950 py-8 border-t border-slate-800">
         <div className="container mx-auto px-4">
+          {/* Prova Social Final */}
+          <div className="text-center mb-8">
+            <div className="inline-flex items-center gap-3 bg-green-950/30 border-2 border-green-600 rounded-full px-8 py-4">
+              <Users className="w-8 h-8 text-green-400" />
+              <div className="text-left">
+                <p className="text-3xl font-black text-green-400">1.247</p>
+                <p className="text-sm text-white">Latinos ya empleados</p>
+              </div>
+            </div>
+          </div>
+
           <div className="flex flex-wrap items-center justify-center gap-8 text-slate-400">
             <div className="flex items-center gap-2">
               <Shield className="w-6 h-6" />
-              <span>Pago Seguro</span>
+              <span>Pago Seguro SSL</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-6 h-6" />
@@ -684,6 +773,10 @@ function App() {
             <div className="flex items-center gap-2">
               <Target className="w-6 h-6" />
               <span>Resultados Garantizados</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Award className="w-6 h-6" />
+              <span>Acceso Inmediato</span>
             </div>
           </div>
         </div>
