@@ -25,7 +25,7 @@ function App() {
     seconds: 58
   })
   const [viewersCount] = useState(39)
-  const [copiesLeft] = useState(47)
+  const [copiesLeft] = useState(9)
 
   useEffect(() => {
     const timer = setInterval(() => {
