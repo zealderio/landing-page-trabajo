@@ -76,7 +76,7 @@ function App() {
       </div>
 
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-12 sm:py-20 pt-24">
+      <section className="container mx-auto px-4 pt-24 pb-12 sm:pt-28 sm:pb-20">
         <div className="text-center space-y-6">
           <Badge variant="destructive" className="text-sm sm:text-base px-4 py-2 animate-pulse">
             ⚠️ ATENCIÓN: Si aplicas en Indeed/LinkedIn, estás perdiendo tu tiempo
