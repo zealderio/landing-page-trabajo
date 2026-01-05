@@ -50,25 +50,25 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
-      {/* Fixed Header com Urgência - TIMER VERMELHO GRANDE */}
-      <div className="sticky top-0 z-50 bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-4 px-4 shadow-2xl border-b-4 border-red-900">
-        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <AlertCircle className="w-7 h-7 animate-pulse text-yellow-300" />
-            <span className="font-black text-lg sm:text-xl tracking-wide">⏰ OFERTA EXPIRA EM:</span>
+      {/* Fixed Header com Urgência - TIMER VERMELHO */}
+      <div className="sticky top-0 z-50 bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-3 px-4 shadow-2xl border-b-4 border-red-900">
+        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <AlertCircle className="w-5 h-5 animate-pulse text-yellow-300" />
+            <span className="font-bold text-sm sm:text-base">⏰ OFERTA EXPIRA EM:</span>
           </div>
           <div className="flex items-center gap-2">
             <div className="flex gap-2">
-              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
-                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.hours).padStart(2, '0')}</span>
+              <div className="bg-black/50 px-3 py-2 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-2xl font-black">{String(timeLeft.hours).padStart(2, '0')}</span>
               </div>
-              <span className="text-4xl sm:text-5xl font-black">:</span>
-              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
-                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.minutes).padStart(2, '0')}</span>
+              <span className="text-2xl font-black">:</span>
+              <div className="bg-black/50 px-3 py-2 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-2xl font-black">{String(timeLeft.minutes).padStart(2, '0')}</span>
               </div>
-              <span className="text-4xl sm:text-5xl font-black">:</span>
-              <div className="bg-black/50 px-5 py-3 rounded-lg shadow-xl border-2 border-white/20">
-                <span className="text-4xl sm:text-5xl font-black">{String(timeLeft.seconds).padStart(2, '0')}</span>
+              <span className="text-2xl font-black">:</span>
+              <div className="bg-black/50 px-3 py-2 rounded-lg shadow-xl border-2 border-white/20">
+                <span className="text-2xl font-black">{String(timeLeft.seconds).padStart(2, '0')}</span>
               </div>
             </div>
           </div>
