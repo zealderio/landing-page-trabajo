@@ -51,7 +51,7 @@ function App() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
       {/* Fixed Header com Urgência - TIMER VERMELHO */}
-      <div className="sticky top-0 z-50 bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-3 px-4 shadow-2xl border-b-4 border-red-900">
+      <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-3 px-4 shadow-2xl border-b-4 border-red-900">
         <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <AlertCircle className="w-5 h-5 animate-pulse text-yellow-300" />
@@ -76,7 +76,7 @@ function App() {
       </div>
 
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-12 sm:py-20">
+      <section className="container mx-auto px-4 py-12 sm:py-20 pt-24">
         <div className="text-center space-y-6">
           <Badge variant="destructive" className="text-sm sm:text-base px-4 py-2 animate-pulse">
             ⚠️ ATENCIÓN: Si aplicas en Indeed/LinkedIn, estás perdiendo tu tiempo
