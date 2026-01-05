@@ -163,7 +163,7 @@ function App() {
 
       {/* Historia de Éxito Principal */}
       <section className="container mx-auto px-4 py-16">
-        <Card className="bg-gradient-to-br from-green-950/30 to-emerald-950/30 border-green-800 max-w-4xl mx-auto">
+        <Card className="bg-gradient-to-br from-blue-900/80 to-indigo-900/80 border-blue-600 max-w-4xl mx-auto shadow-2xl">
           <CardHeader>
             <CardTitle className="text-2xl sm:text-3xl text-white text-center">
               La verdad que nadie te dice:
