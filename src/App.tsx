@@ -651,17 +651,38 @@ function App() {
                   <p className="text-green-400 font-bold text-lg">🔒 PAGAMENTO 100% SEGURO SSL</p>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4">
-                  <div className="bg-white px-4 py-2 rounded shadow-lg">
-                    <p className="text-blue-600 font-bold text-lg">VISA</p>
+                  {/* Visa */}
+                  <div className="bg-white px-6 py-3 rounded shadow-lg">
+                    <svg className="h-8" viewBox="0 0 48 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M18.5 2L15.8 14H12.9L15.6 2H18.5ZM27.7 9.2C27.7 8.3 28.5 7.8 29.8 7.7C30.5 7.7 31.4 7.8 32.2 8.2L32.7 5.8C31.8 5.5 30.9 5.3 29.8 5.3C27 5.3 25 6.8 25 9C25 10.7 26.5 11.6 27.6 12.2C28.8 12.8 29.2 13.1 29.2 13.6C29.2 14.3 28.3 14.6 27.5 14.6C26.2 14.6 25.5 14.4 24.4 13.9L23.9 16.4C25 16.8 26 17 27.4 17C30.4 17 32.4 15.6 32.4 13.2C32.4 10.6 29.2 10.5 27.7 9.2ZM41.3 14H44L41.7 2H39.2C38.5 2 38 2.3 37.7 2.9L33.2 14H36.2L36.8 12.3H40.5L41.3 14ZM37.6 10L38.9 6.5L39.7 10H37.6ZM12.6 2L9.7 11.1L9.4 9.6C8.9 7.8 7.2 5.8 5.3 4.8L7.9 14H10.9L15.6 2H12.6Z" fill="#1434CB"/>
+                      <path d="M7.1 2H2L2 2.3C5.6 3.2 8 5.4 9.2 8.2L8 3C7.8 2.4 7.3 2.1 6.6 2H7.1Z" fill="#F7981D"/>
+                    </svg>
                   </div>
-                  <div className="bg-white px-4 py-2 rounded shadow-lg">
-                    <p className="text-orange-600 font-bold text-lg">Mastercard</p>
+
+                  {/* Mastercard */}
+                  <div className="bg-white px-6 py-3 rounded shadow-lg">
+                    <svg className="h-8" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="12" fill="#EB001B"/>
+                      <circle cx="32" cy="16" r="12" fill="#F79E1B"/>
+                      <path d="M24 8C21.7909 9.76805 20.4 12.5189 20.4 15.6C20.4 18.6811 21.7909 21.432 24 23.2C26.2091 21.432 27.6 18.6811 27.6 15.6C27.6 12.5189 26.2091 9.76805 24 8Z" fill="#FF5F00"/>
+                    </svg>
                   </div>
-                  <div className="bg-white px-4 py-2 rounded shadow-lg">
-                    <p className="text-blue-500 font-bold text-lg">AMEX</p>
+
+                  {/* American Express */}
+                  <div className="bg-white px-6 py-3 rounded shadow-lg">
+                    <svg className="h-8" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="48" height="32" rx="4" fill="#006FCF"/>
+                      <path d="M10.5 12H8L11 20H13.5L16.5 12H14L12.25 17.5L10.5 12ZM17 12L14.5 20H17L17.5 18H20L20.5 20H23L20 12H17ZM18.2 16L18.8 14L19.4 16H18.2ZM24 12V20H26.5V17H27.5L29 20H31.5L29.8 16.8C30.5 16.4 31 15.6 31 14.5C31 13 29.8 12 28 12H24ZM26.5 14H27.5C28 14 28.5 14.3 28.5 14.8C28.5 15.3 28 15.6 27.5 15.6H26.5V14ZM32 12V20H37V18H34.5V16.5H37V14.5H34.5V14H37V12H32Z" fill="white"/>
+                    </svg>
                   </div>
-                  <div className="bg-white px-4 py-2 rounded shadow-lg">
-                    <p className="text-purple-600 font-bold text-lg">Discover</p>
+
+                  {/* Discover */}
+                  <div className="bg-white px-6 py-3 rounded shadow-lg">
+                    <svg className="h-8" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="48" height="32" rx="4" fill="#FF6000"/>
+                      <path d="M6 12H8.5C10 12 11 13 11 14.5C11 16 10 17 8.5 17H7.5V20H6V12ZM7.5 15.5H8.5C9 15.5 9.5 15 9.5 14.5C9.5 14 9 13.5 8.5 13.5H7.5V15.5ZM12 12H13.5V20H12V12ZM15 16.5C15 14.5 16.5 13 18.5 13C19.5 13 20.5 13.5 21 14.5L19.8 15.2C19.5 14.7 19 14.5 18.5 14.5C17.5 14.5 16.5 15.3 16.5 16.5C16.5 17.7 17.5 18.5 18.5 18.5C19 18.5 19.5 18.3 19.8 17.8L21 18.5C20.5 19.5 19.5 20 18.5 20C16.5 20 15 18.5 15 16.5Z" fill="white"/>
+                      <ellipse cx="38" cy="16" rx="10" ry="16" fill="#FFAE00"/>
+                    </svg>
                   </div>
                 </div>
                 <p className="text-center text-slate-400 text-sm">
