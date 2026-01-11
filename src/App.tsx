@@ -7,7 +7,6 @@ import {
   XCircle,
   Clock,
   Users,
-  TrendingUp,
   Shield,
   Star,
   AlertCircle,
